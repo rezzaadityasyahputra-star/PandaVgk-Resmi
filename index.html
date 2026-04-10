@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PANDAVGK - Official Website</title>
+    <style>
+        /* Import Font dari Google Fonts */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            color: white;
+        }
+
+        /* Animasi Muncul */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            text-align: center;
+            animation: fadeInUp 1s ease-out;
+        }
+
+        /* Nama Web di Atas */
+        .web-name {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 5px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 5px 15px rgba(0, 198, 255, 0.3));
+        }
+
+        /* Kotak Tabel Tengah (Glassmorphism) */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            padding: 40px 60px;
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            max-width: 90%;
+            margin: 0 auto;
+            transition: transform 0.3s ease;
+        }
+
+        .glass-card:hover {
+            transform: scale(1.02);
+            border: 1px solid rgba(0, 198, 255, 0.5);
+        }
+
+        .welcome-text {
+            font-size: 1.5rem;
+            font-weight: 400;
+            line-height: 1.6;
+        }
+
+        .welcome-text span {
+            display: block;
+            font-weight: 600;
+            color: #00c6ff;
+            margin-top: 10px;
+        }
+
+        /* Tombol Kunjungi */
+        .btn-visit {
+            margin-top: 30px;
+            padding: 15px 40px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: white;
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 114, 255, 0.4);
+        }
+
+        .btn-visit:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0, 198, 255, 0.6);
+            letter-spacing: 2px;
+        }
+
+        /* Dekorasi Tambahan: Lingkaran Cahaya */
+        .circle {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(#00c6ff, transparent);
+            border-radius: 50%;
+            z-index: -1;
+            opacity: 0.2;
+        }
+
+        .c1 { top: 10%; left: 15%; }
+        .c2 { bottom: 10%; right: 15%; }
+
+    </style>
+</head>
+<body>
+
+    <div class="circle c1"></div>
+    <div class="circle c2"></div>
+
+    <div class="container">
+        <h1 class="web-name">PANDAVGK</h1>
+
+        <div class="glass-card">
+            <p class="welcome-text">
+                SELAMAT DATANG DI
+                <span>WEBSITE RESMI PANDAVGK</span>
+            </p>
+        </div>
+
+        <a href="https://pandavgk-website-resmi-9bph.vercel.app/"class="btn-visit">KUNJUNGI SEKARANG</a>
+    </div>
+
+</body>
+</html>
