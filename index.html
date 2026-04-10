@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PANDAVGK - Official Website</title>
+    <title>PANDAVGK - Maintenance</title>
     <style>
-        /* Import Font dari Google Fonts */
         @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
 
         * {
@@ -17,132 +16,147 @@
 
         body {
             background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
-            height: 100vh;
+            min-height: 100vh;
+            color: white;
             display: flex;
             justify-content: center;
             align-items: center;
+            padding: 20px;
             overflow: hidden;
-            color: white;
         }
 
-        /* Animasi Muncul */
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        .container {
-            text-align: center;
-            animation: fadeInUp 1s ease-out;
-        }
-
-        /* Nama Web di Atas */
-        .web-name {
-            font-size: 3rem;
-            font-weight: 800;
-            letter-spacing: 5px;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            background: linear-gradient(to right, #00c6ff, #0072ff);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-            filter: drop-shadow(0 5px 15px rgba(0, 198, 255, 0.3));
-        }
-
-        /* Kotak Tabel Tengah (Glassmorphism) */
-        .glass-card {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(15px);
-            -webkit-backdrop-filter: blur(15px);
-            border: 1px solid rgba(255, 255, 255, 0.2);
-            padding: 40px 60px;
-            border-radius: 20px;
-            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
-            max-width: 90%;
-            margin: 0 auto;
-            transition: transform 0.3s ease;
-        }
-
-        .glass-card:hover {
-            transform: scale(1.02);
-            border: 1px solid rgba(0, 198, 255, 0.5);
-        }
-
-        .welcome-text {
-            font-size: 1.5rem;
-            font-weight: 400;
-            line-height: 1.6;
-        }
-
-        .welcome-text span {
-            display: block;
-            font-weight: 600;
-            color: #00c6ff;
-            margin-top: 10px;
-        }
-
-        /* Tombol Kunjungi */
-        .btn-visit {
-            margin-top: 30px;
-            padding: 15px 40px;
-            font-size: 1.1rem;
-            font-weight: 600;
-            color: white;
-            background: linear-gradient(45deg, #00c6ff, #0072ff);
-            border: none;
-            border-radius: 50px;
-            cursor: pointer;
-            text-decoration: none;
-            display: inline-block;
-            transition: all 0.3s ease;
-            box-shadow: 0 4px 15px rgba(0, 114, 255, 0.4);
-        }
-
-        .btn-visit:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 25px rgba(0, 198, 255, 0.6);
-            letter-spacing: 2px;
-        }
-
-        /* Dekorasi Tambahan: Lingkaran Cahaya */
-        .circle {
+        /* Animasi Background Bergerak */
+        body::before {
+            content: "";
             position: absolute;
             width: 300px;
             height: 300px;
-            background: radial-gradient(#00c6ff, transparent);
+            background: rgba(0, 198, 255, 0.2);
+            filter: blur(80px);
             border-radius: 50%;
+            top: 10%;
+            left: 10%;
             z-index: -1;
-            opacity: 0.2;
+            animation: move 10s infinite alternate;
         }
 
-        .c1 { top: 10%; left: 15%; }
-        .c2 { bottom: 10%; right: 15%; }
+        @keyframes move {
+            from { transform: translate(0, 0); }
+            to { transform: translate(100px, 100px); }
+        }
 
+        /* Kontainer Utama */
+        .maintenance-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 50px 30px;
+            text-align: center;
+            max-width: 500px;
+            width: 100%;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, 0.5);
+            animation: zoomIn 0.8s ease-out;
+        }
+
+        @keyframes zoomIn {
+            from { opacity: 0; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1); }
+        }
+
+        .icon-warning {
+            font-size: 50px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .title {
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(to right, #00c6ff, #0072ff);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+        }
+
+        .message {
+            font-size: 1rem;
+            color: #e0e0e0;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+
+        .timer-wrapper {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 15px;
+            border-radius: 15px;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .seconds {
+            font-weight: 800;
+            color: #00c6ff;
+            font-size: 1.2rem;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #00c6ff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: 0.3s;
+            opacity: 0.7;
+        }
+
+        .btn-link:hover {
+            opacity: 1;
+            text-decoration: underline;
+        }
     </style>
 </head>
 <body>
 
-    <div class="circle c1"></div>
-    <div class="circle c2"></div>
+    <div class="maintenance-card">
+        <span class="icon-warning">🛠️</span>
+        <h1 class="title">Mohon Maaf</h1>
+        <p class="message">
+            Website sedang diperbarui untuk meningkatkan layanan kami.<br>
+            <strong>Harap kembali jam 06.00 - 12.46.</strong>
+        </p>
 
-    <div class="container">
-        <h1 class="web-name">PANDAVGK</h1>
-
-        <div class="glass-card">
-            <p class="welcome-text">
-                SELAMAT DATANG DI
-                <span>WEBSITE RESMI PANDAVGK</span>
-            </p>
+        <div class="timer-wrapper">
+            Anda akan dialihkan otomatis dalam <span id="countdown" class="seconds">15</span> detik
         </div>
 
-        <a href="https://pandavgk-website-resmi-9bph.vercel.app/"class="btn-visit">KUNJUNGI SEKARANG</a>
+        <br>
+        <a href="URL_TUJUAN_DISINI" id="manual-link" class="btn-link">Klik di sini jika tidak beralih otomatis</a>
     </div>
+
+    <script>
+        // ISI LINK TUJUAN DI SINI
+        const targetURL = "https://download-pandavgk-u4nz.vercel.app/"; 
+        let timeLeft = 15;
+
+        const countdownElement = document.getElementById('countdown');
+        const manualLink = document.getElementById('manual-link');
+
+        // Set link manual
+        manualLink.href = targetURL;
+
+        const timer = setInterval(() => {
+            timeLeft--;
+            countdownElement.textContent = timeLeft;
+
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                window.location.href = targetURL;
+            }
+        }, 1000);
+    </script>
 
 </body>
 </html>
